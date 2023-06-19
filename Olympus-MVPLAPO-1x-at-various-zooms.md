@@ -1,6 +1,7 @@
 Setup:
 - Ronchi ruling: 40 lp/mm
-- Camera: Photometric Iris 15
+- Camera: Teledyne Photometrics Iris 15
+- Tube lens: Olympus MVX-TLU 
 - Medium: 20 mm glass + oil (n1.52)
 ***
 
